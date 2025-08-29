@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Main Menu.unity
+    guid: 62da17e6ade429b4ebaf17a586575995
+  - enabled: 1
+    path: Assets/Scenes/Cloud Anchors Menu.unity
+    guid: 95615d76ff92ce54ba72d69b73d7567c
+  - enabled: 1
+    path: Assets/Scenes/Cloud Anchors Setup.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 1
+    path: Assets/Scenes/Explore.unity
+    guid: 45003b6c0bf6d9f48ae09610706a0def
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: f95061a5cab0ac043a8c43cc2b90ddb7, type: 2}
+    UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: 1d0591a8eec36464c92f50ae11dad3ac, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: bf410359c52e0aa4295a36002e040ec0, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 450bdd986420fe34aadb973392a5a1c8, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: b3605b9cf27032f4191caaa01d8b3a0d, type: 2}

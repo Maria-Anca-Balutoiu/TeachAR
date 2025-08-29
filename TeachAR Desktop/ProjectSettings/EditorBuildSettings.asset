@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Main Menu.unity
+    guid: 76199c5359ce5cf45a9bd17f38fb2f53
+  - enabled: 1
+    path: Assets/Scenes/Builder.unity
+    guid: 59815ceb932d5454e9a06e6b03b8bca7
+  - enabled: 1
+    path: Assets/Scenes/Admin Main Menu.unity
+    guid: 7146404962111464ab33e6b265eb0211
+  - enabled: 1
+    path: Assets/Scenes/Admin Users.unity
+    guid: 93b6c94a6412f0f47817212eded9f355
+  - enabled: 1
+    path: Assets/Scenes/Teacher Main Menu.unity
+    guid: 199159f35c71a9a4ba59c7ac0c906d5a
+  - enabled: 1
+    path: Assets/Scenes/Teacher Quests.unity
+    guid: bcadface285b87b4ca2add6b962be283
+  - enabled: 1
+    path: Assets/Scenes/Quest Creator.unity
+    guid: 0cfc7914e8b85f249b317fd19ea859aa
+  - enabled: 1
+    path: Assets/Scenes/Teacher Grading.unity
+    guid: e3c716e80c1f6c14dbeadef9bcf7baba
+  - enabled: 1
+    path: Assets/Scenes/Class Management.unity
+    guid: d1ee470d58877624087d23392645d2e4
+  - enabled: 1
+    path: Assets/Scenes/Teacher Classes.unity
+    guid: 9ad80589eae27ae409367dd40df97604
+  - enabled: 1
+    path: Assets/Scenes/Admin Statistics Buildings.unity
+    guid: e88bb96817f3cb84b9c47b65b1c95a53
+  m_configObjects: {}

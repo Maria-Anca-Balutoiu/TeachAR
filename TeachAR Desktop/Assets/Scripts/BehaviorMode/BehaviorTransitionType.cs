@@ -1,0 +1,6 @@
+public enum BehaviorTransitionType
+{
+    ACTIVITY_TRANSITION,
+    DECISION_TRANSITION_TRUE,
+    DECISION_TRANSITION_FALSE
+}
